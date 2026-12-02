@@ -1,8 +1,9 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://baara-azabu-juban.vercel.app";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: "BAARA Azabu -juban｜麻布十番のカクテルバー",
   description:
@@ -31,3 +32,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"BAARA Azabu-juban", openGraph:{...originalMetadata.openGraph,title:"BAARA Azabu-juban"},twitter:{...originalMetadata.twitter,title:"BAARA Azabu-juban"}};
