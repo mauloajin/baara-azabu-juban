@@ -1,4 +1,4 @@
-const officialUrl = "https://www.baara.jp/";
+const officialUrl = "https://baara.webflow.io/";
 const reservationUrl = "https://www.tablecheck.com/en/baara-azabujuban";
 const instagramUrl = "https://www.instagram.com/baara_azabujuban/";
 const mapUrl = "https://www.google.com/maps/search/?api=1&query=BAARA%20Azabu-Juban%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA1-7-12";
@@ -86,7 +86,7 @@ export default function Home() {
       </header>
 
       <section className="hero" id="top">
-        <div className="heroGlow" />
+        
         <div className="heroContent">
           <p className="eyebrow">AZABU-JUBAN · TOKYO</p>
           <h1><span>BAARA</span><small>Azabu -juban</small></h1>
@@ -94,7 +94,7 @@ export default function Home() {
           <p className="heroText">国産フルーツ、ハーブ、お茶。世界と日本の素材を重ね、オーセンティックな技術と自由な感性で表現するカクテルバー。</p>
           <div className="heroActions">
             <ExternalLink href={reservationUrl} className="button primary">席を予約する</ExternalLink>
-            <ExternalLink href={mapUrl} className="button secondary">Googleマップ</ExternalLink>
+            <a href="tel:0368041039" className="button secondary">電話する<span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div className="heroMeta"><span>OPEN DAILY</span><strong>18:00 — 26:00</strong></div>
@@ -115,7 +115,7 @@ export default function Home() {
       <section className="menu section dark" id="menu">
         <div className="sectionNumber">02 / MENU</div>
         <div className="sectionTitle"><p>DRINK & FOOD</p><h2>一杯とひと皿を、<br/>自由に組み合わせて。</h2></div>
-        <div className="menuGrid">
+        <div className="cocktailPhotos"><figure><img src="/images/baara-2.jpg" alt="BAARA麻布十番のカクテル" width="1000" height="1000" loading="lazy"/></figure><figure><img src="/images/baara-3.jpg" alt="BAARA麻布十番・緑色のカクテル" width="1000" height="1000" loading="lazy"/></figure></div><div className="menuGrid">
           <article><span>01</span><h3>Special Cocktails</h3><p>国産フルーツ、ハーブ、緑茶や抹茶などを使うBAARAのオリジナルカクテル。</p></article>
           <article><span>02</span><h3>Whisky & Wine</h3><p>余市、山崎、白州、響をはじめとするウイスキー、赤・白ワイン、シャンパン。</p></article>
           <article><span>03</span><h3>Food</h3><p>自家製鹿肉ジャーキー、仔羊のスパイシー串、特製和牛カレー、パスタなど。</p></article>
@@ -125,7 +125,7 @@ export default function Home() {
         <ExternalLink href={`${officialUrl}#menu`} className="textLink">公式メニューを見る</ExternalLink>
       </section>
 
-      <section className="info section" id="info">
+      <section className="seating section"><div className="sectionNumber">03 / SEATING & RESERVATIONS</div><div className="introBody"><h2>カウンターと、<br/>ソファーの席。</h2><div><p>イギリスのアンティークを取り入れた店内に、カウンター席とソファー席をご用意しています。カクテルを中心に、お食事も組み合わせてお楽しみいただけます。</p><p>オンライン予約はTableCheckから。人数・日時を選び、ご予約内容をご確認ください。</p><div className="heroActions"><ExternalLink href={reservationUrl} className="button primary">TableCheckで予約</ExternalLink><a className="button" href="tel:0368041039">03-6804-1039</a></div></div></div></section><section className="info section" id="info">
         <div className="sectionNumber">03 / INFORMATION</div>
         <div className="infoLayout">
           <div><p className="eyebrow darkText">BAR INFORMATION</p><h2>BAARA<br/><small>Azabu -juban</small></h2><p>バー・カクテルバー・ワインバー</p></div>
@@ -139,8 +139,8 @@ export default function Home() {
         <div className="linkRow"><ExternalLink href={reservationUrl}>オンライン予約</ExternalLink><ExternalLink href={mapUrl}>Googleマップ</ExternalLink><ExternalLink href={officialUrl}>公式サイト</ExternalLink><ExternalLink href={instagramUrl}>Instagram</ExternalLink></div>
       </section>
 
-      <section className="english section dark" id="english" lang="en">
-        <div className="sectionNumber">04 / ENGLISH GUIDE</div>
+      <section className="access section" id="access"><div className="sectionNumber">05 / ACCESS</div><div className="introBody"><h2>麻布十番駅から、<br/>歩いて地下1階へ。</h2><div><p>南北線4番出口から徒歩3分、大江戸線7番出口から徒歩2分。麻布十番Ohmiyaビルの地下1階です。</p><p>東京都港区麻布十番1丁目7−12<br/>麻布十番Ohmiyaビル B1</p><ExternalLink href={mapUrl} className="button primary">Googleマップで道順</ExternalLink></div></div></section><section className="english section dark" id="english" lang="en">
+        <div className="sectionNumber">06 / ENGLISH GUIDE</div>
         <div className="englishGrid">
           <div><p className="eyebrow">VISITING BAARA</p><h2>A cocktail story<br/>in Azabu-Juban.</h2></div>
           <div>
@@ -153,7 +153,7 @@ export default function Home() {
       </section>
 
       <section className="faq section" id="faq">
-        <div className="sectionNumber">05 / FAQ</div>
+        <div className="sectionNumber">07 / FAQ</div>
         <h2>よくあるご質問</h2>
         <div className="faqList">{faqs.map(({ q, a }, i) => <details key={q}><summary><span>0{i + 1}</span>{q}</summary><p>{a}</p></details>)}</div>
       </section>
@@ -162,7 +162,7 @@ export default function Home() {
         <details><summary id="search-title">関連する検索語 / Related searches</summary><div><p lang="ja">{japaneseKeywords.join(" · ")}</p><p lang="en">{englishKeywords.join(" · ")}</p></div></details>
       </section>
 
-      <footer>
+      <section className="closing section dark"><p className="eyebrow">BAARA / AZABU-JUBAN</p><h2>麻布十番で、一杯を。</h2><div className="heroActions"><ExternalLink href={reservationUrl} className="button primary">席を予約する</ExternalLink><a href="tel:0368041039" className="button secondary">03-6804-1039</a></div></section><footer>
         <div><strong>BAARA</strong><span>Azabu -juban</span></div>
         <address>〒106-0045 東京都港区麻布十番1丁目7−12 麻布十番Ohmiyaビル B1<br/><a href="tel:0368041039">03-6804-1039</a> · 18:00〜26:00</address>
         <p>© BAARA Azabu -juban</p>
